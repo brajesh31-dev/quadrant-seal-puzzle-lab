@@ -1,0 +1,14 @@
+name: Puzzle behavior
+description: Report a reproducible native interaction issue
+body:
+  - type: textarea
+    attributes:
+      label: Edition, row, column, seal and steps
+      description: Keep all records fictional and omit private details.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected and actual board receipt
+    validations:
+      required: true
