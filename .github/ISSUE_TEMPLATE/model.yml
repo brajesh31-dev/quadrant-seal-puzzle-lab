@@ -1,0 +1,13 @@
+name: Model and accessibility review
+description: Suggest a focused improvement with independent evidence
+body:
+  - type: textarea
+    attributes:
+      label: Rule discrepancy or keyboard interaction
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Independent oracle or native browser evidence
+    validations:
+      required: true
