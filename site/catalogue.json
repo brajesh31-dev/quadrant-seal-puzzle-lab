@@ -1,0 +1,6 @@
+[
+  {"id":"amber","name":"Amber register","note":"A compact opening cluster with an isolated final seal.","clues":[1,2,3,0,2,1,0,0,3,0,0,0,0,0,0,1]},
+  {"id":"indigo","name":"Indigo fold","note":"Clues cross the upper corners and inner register.","clues":[1,0,0,3,4,0,3,0,0,1,4,0,0,0,0,4]},
+  {"id":"lacquer","name":"Lacquer trace","note":"The edge clues leave an open center to resolve.","clues":[0,4,3,0,3,0,0,4,1,0,0,0,0,1,2,0]},
+  {"id":"ivory","name":"Ivory stamp","note":"A shallow diagonal of fixed impressions frames the plate.","clues":[4,2,0,0,0,0,1,0,3,0,0,2,0,0,2,4]}
+]
